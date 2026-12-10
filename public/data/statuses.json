@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": null,
+  "centers": {
+    "sklif": {
+      "id": "sklif", "sourceUrl": "https://sklif.mos.ru/donation/krov/",
+      "checkedAt": null, "lastSuccessAt": null, "sourceUpdateDate": null,
+      "httpStatus": null, "error": "Автоматическая проверка еще не запускалась",
+      "groupResults": []
+    },
+    "fmba": {
+      "id": "fmba", "sourceUrl": "https://bloodfmba.ru/",
+      "checkedAt": null, "lastSuccessAt": null, "sourceUpdateDate": null,
+      "httpStatus": null, "error": "Автоматическая проверка еще не запускалась",
+      "groupResults": []
+    }
+  }
+}
