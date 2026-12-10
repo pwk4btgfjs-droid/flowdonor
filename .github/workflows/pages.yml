@@ -1,9 +1,10 @@
 name: Update donor signals and publish FlowDonor
+
 on:
   push:
     branches: [main]
   schedule:
-    - cron: '17 6 * * *' # 09:17 Moscow time, daily; GitHub may delay scheduled jobs
+    - cron: '17 6 * * *' # Daily at 09:17 Moscow time; GitHub may delay scheduled jobs
   workflow_dispatch:
 
 permissions:
@@ -16,11 +17,8 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  build-and-deploy:
+  build:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -52,6 +50,14 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: ./dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
       - name: Deploy site
         id: deployment
         uses: actions/deploy-pages@v4
