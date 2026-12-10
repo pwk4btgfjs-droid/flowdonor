@@ -1,18 +1,124 @@
 {
   "schemaVersion": 1,
-  "generatedAt": null,
+  "generatedAt": "2026-12-10T11:15:09.891Z",
   "centers": {
     "sklif": {
-      "id": "sklif", "sourceUrl": "https://sklif.mos.ru/donation/krov/",
-      "checkedAt": null, "lastSuccessAt": null, "sourceUpdateDate": null,
-      "httpStatus": null, "error": "Автоматическая проверка еще не запускалась",
-      "groupResults": []
+      "id": "sklif",
+      "sourceUrl": "https://sklif.mos.ru/donation/krov/",
+      "checkedAt": "2026-12-10T11:15:09.891Z",
+      "lastSuccessAt": "2026-12-10T11:15:09.891Z",
+      "sourceUpdateDate": null,
+      "httpStatus": 200,
+      "error": null,
+      "groupResults": [
+        {
+          "group": "0(I) Rh+",
+          "statusCode": "need",
+          "statusLabel": "Ждем визита к нам",
+          "rawCssClass": "bloodGroups__rh-yellow"
+        },
+        {
+          "group": "0(I) Rh-",
+          "statusCode": "urgent",
+          "statusLabel": "Настоятельно просим сдать кровь",
+          "rawCssClass": "bloodGroups__rh-red"
+        },
+        {
+          "group": "A(II) Rh+",
+          "statusCode": "need",
+          "statusLabel": "Ждем визита к нам",
+          "rawCssClass": "bloodGroups__rh-yellow"
+        },
+        {
+          "group": "A(II) Rh-",
+          "statusCode": "urgent",
+          "statusLabel": "Настоятельно просим сдать кровь",
+          "rawCssClass": "bloodGroups__rh-red"
+        },
+        {
+          "group": "B(III) Rh+",
+          "statusCode": "sufficient",
+          "statusLabel": "Достаточное количество компонентов",
+          "rawCssClass": "bloodGroups__rh-green"
+        },
+        {
+          "group": "B(III) Rh-",
+          "statusCode": "urgent",
+          "statusLabel": "Настоятельно просим сдать кровь",
+          "rawCssClass": "bloodGroups__rh-red"
+        },
+        {
+          "group": "AB(IV) Rh+",
+          "statusCode": "need",
+          "statusLabel": "Ждем визита к нам",
+          "rawCssClass": "bloodGroups__rh-yellow"
+        },
+        {
+          "group": "AB(IV) Rh-",
+          "statusCode": "urgent",
+          "statusLabel": "Настоятельно просим сдать кровь",
+          "rawCssClass": "bloodGroups__rh-red"
+        }
+      ]
     },
     "fmba": {
-      "id": "fmba", "sourceUrl": "https://bloodfmba.ru/",
-      "checkedAt": null, "lastSuccessAt": null, "sourceUpdateDate": null,
-      "httpStatus": null, "error": "Автоматическая проверка еще не запускалась",
-      "groupResults": []
+      "id": "fmba",
+      "sourceUrl": "https://bloodfmba.ru/",
+      "checkedAt": "2026-12-10T11:15:11.332Z",
+      "lastSuccessAt": "2026-12-10T11:15:11.332Z",
+      "sourceUpdateDate": null,
+      "httpStatus": 200,
+      "error": null,
+      "groupResults": [
+        {
+          "group": "0(I) Rh+",
+          "statusCode": "urgent",
+          "statusLabel": "Повышенная потребность в крови данной группы",
+          "rawCssClass": "donor-light__box red"
+        },
+        {
+          "group": "0(I) Rh-",
+          "statusCode": "urgent",
+          "statusLabel": "Повышенная потребность в крови данной группы",
+          "rawCssClass": "donor-light__box red"
+        },
+        {
+          "group": "A(II) Rh+",
+          "statusCode": "urgent",
+          "statusLabel": "Повышенная потребность в крови данной группы",
+          "rawCssClass": "donor-light__box red"
+        },
+        {
+          "group": "A(II) Rh-",
+          "statusCode": "urgent",
+          "statusLabel": "Повышенная потребность в крови данной группы",
+          "rawCssClass": "donor-light__box red"
+        },
+        {
+          "group": "B(III) Rh+",
+          "statusCode": "urgent",
+          "statusLabel": "Повышенная потребность в крови данной группы",
+          "rawCssClass": "donor-light__box red"
+        },
+        {
+          "group": "B(III) Rh-",
+          "statusCode": "urgent",
+          "statusLabel": "Повышенная потребность в крови данной группы",
+          "rawCssClass": "donor-light__box red"
+        },
+        {
+          "group": "AB(IV) Rh+",
+          "statusCode": "urgent",
+          "statusLabel": "Повышенная потребность в крови данной группы",
+          "rawCssClass": "donor-light__box red"
+        },
+        {
+          "group": "AB(IV) Rh-",
+          "statusCode": "urgent",
+          "statusLabel": "Повышенная потребность в крови данной группы",
+          "rawCssClass": "donor-light__box red"
+        }
+      ]
     }
   }
 }
