@@ -13,11 +13,16 @@ function formatDate(value: string | null, withTime = false): string {
 }
 function LastCheck({ data }: { data: CenterCheck | null }) {
   if (!data) return <p className="text-xs text-slate-500">Проверка источника еще не выполнена.</p>;
+  const lastSuccess = data.lastSuccessAt ? Date.parse(data.lastSuccessAt) : NaN;
+  const hoursSinceCheck = Number.isFinite(lastSuccess) ? (Date.now() - lastSuccess) / 3_600_000 : Infinity;
+  // Возраст последней успешной проверки не равен дате обновления информации самим центром.
+  const checkIsOld = hoursSinceCheck > 72;
   return (
     <div className="mt-3 space-y-1 text-xs text-slate-500">
       <p>Публикация центра: <strong className="text-slate-700">{formatDate(data.sourceUpdateDate)}</strong></p>
       <p>Последняя успешная проверка FlowDonor: <strong className="text-slate-700">{formatDate(data.lastSuccessAt, true)}</strong></p>
       <p>Последняя попытка проверки: {formatDate(data.checkedAt, true)}</p>
+      {checkIsOld && <p className="text-amber-700">Последняя успешная проверка FlowDonor была более 72 часов назад (или ее дата неизвестна). Статус мог измениться: уточните информацию на официальном сайте центра.</p>}
       {data.error && <p className="text-amber-700">Источник недоступен или не разобран: {data.error}. Последние сохраненные сведения могут отличаться от текущих.</p>}
     </div>
   );
