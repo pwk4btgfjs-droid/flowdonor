@@ -157,6 +157,10 @@ export default function CalendarView() {
       setPlanMessage({ kind: "warn", text: "Некорректная дата" });
       return;
     }
+    if (planDate < today) {
+      setPlanMessage({ kind: "warn", text: "Нельзя запланировать донацию на прошедшую дату. Выберите сегодня или более поздний день." });
+      return;
+    }
     if (donations.length === 0) {
       setPlanMessage({
         kind: "warn",
