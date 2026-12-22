@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T15:10:16.633Z",
+  "generatedAt": "2026-12-22T13:56:43.029Z",
   "centers": {
     "sklif": {
       "id": "sklif",
       "sourceUrl": "https://sklif.mos.ru/donation/krov/",
-      "checkedAt": "2026-12-21T15:10:16.633Z",
-      "lastSuccessAt": "2026-12-21T15:10:16.633Z",
+      "checkedAt": "2026-12-22T13:56:43.030Z",
+      "lastSuccessAt": "2026-12-22T13:56:43.030Z",
       "sourceUpdateDate": null,
       "httpStatus": 200,
       "error": null,
@@ -64,8 +64,8 @@
     "fmba": {
       "id": "fmba",
       "sourceUrl": "https://bloodfmba.ru/",
-      "checkedAt": "2026-12-21T15:10:17.806Z",
-      "lastSuccessAt": "2026-12-21T15:10:17.806Z",
+      "checkedAt": "2026-12-22T13:56:44.249Z",
+      "lastSuccessAt": "2026-12-22T13:56:44.249Z",
       "sourceUpdateDate": null,
       "httpStatus": 200,
       "error": null,
